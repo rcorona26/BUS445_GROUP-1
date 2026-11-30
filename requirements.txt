@@ -1,8 +1,9 @@
 #libraries used in the project
 
-pandas
-numpy
+# Libraries used in the project
+pandas==3.1.1
+numpy==2.5.4
 scikit-learn==1.9.1
-scipy
-joblib
-matplotlib
+scipy==1.18.1
+joblib==1.6.0
+matplotlib==3.11.2
